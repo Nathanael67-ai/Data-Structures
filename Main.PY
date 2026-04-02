@@ -1,0 +1,11 @@
+people=["Martin","Nathanael","Riyadh"]
+print(people[1])
+print(len(people))
+people.pop(2)
+print(people.sort())
+sorted=people.sort()
+print(sorted)
+mydictionary={"name":"martin","age":13,"bT":"B+"}
+print(mydictionary["bT"])
+mydictionary["age"]=67
+print(mydictionary["age"])
